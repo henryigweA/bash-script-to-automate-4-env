@@ -205,7 +205,7 @@ Created as part of Azure Cloud & DevOps automation practice using Azure CLI and 
 
 This Bash script automates the deployment of Azure infrastructure for multiple environments using the Azure CLI.
 
-Instead of creating resources manually, the script creates the same infrastructure for the following environments:
+Instead of creating resources manually, the script creates the same infrastructure for the following environments:-
 
 - Test (`test`)
 - Production (`prod`)

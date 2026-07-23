@@ -1,6 +1,6 @@
 #!/usr/bin/bash
 
-#let you enter a location and a uniques name accross your resources
+#this let you enter a location and a uniques name accross your resources
 read -p "Enter New Project Name: " zname
 read -p "Enter Valid Resourcegroup location: " zgroup
 
